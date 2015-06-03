@@ -1,1 +1,1 @@
-Using Angular built a useful website!
+Using Angular to build a useful website!
